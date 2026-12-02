@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Arya Jadhav 👋</h1>
 
 <p align="center">
-  <strong>AI & Data Science student building reliable machine learning and data systems</strong>
+  <strong>Built Data pipelines and ML systems for fraud detection and medical AI | 2× IEEE first author | Hackathon winner</strong>
 </p>
 
 <p align="center">
